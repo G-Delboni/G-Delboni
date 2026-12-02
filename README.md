@@ -1,34 +1,51 @@
-# Gabriel Delboni
+<p align="center">
+  <img src="assets/banner.webp" width="820" alt="Gabriel Delboni Dias. AI Engineer and Forward Deployed Engineer. From customer problem to production system. Projects: Belíssima (aFill), Íris, Nyx. Open to Germany and the Netherlands.">
+</p>
+
+I build LLM systems and stay with them until they run in production: agents with tool calling, structured output, guardrails and evals. My base is backend (Java and Spring Boot, TypeScript, Python). I study Cybersecurity at FATEC Americana, which shapes how I handle prompt injection and personal data in agents.
+
+Based in Brazil. Open to AI Engineer and Forward Deployed Engineer roles in Germany and the Netherlands.
 
 🌐 **English** · [Português](README.pt-BR.md)
 
-Software developer in Brazil, building LLM-based systems: agents with tool calling, structured output, guardrails and evals. My base is backend (Java and Spring Boot, TypeScript, Python), and I study Cybersecurity at FATEC Americana, which shapes how I handle prompt injection and personal data in agents.
+## Projects
 
-At work I build a WhatsApp customer-service agent for a multi-tenant product (private code). The repositories below are my own projects.
+### Belíssima · aFill
 
-## Start here
+My day job: an AI product running in production for aFill's customers. The code is private. My part goes from the customer's problem to the system that serves them.
 
-- **[agente-whatsapp-ia](https://github.com/G-Delboni/agente-whatsapp-ia)**: WhatsApp assistant on the Anthropic API, in Python and FastAPI. Hand-written agent loop with strict tools, prompt caching, cost and personal-data guards, and an eval suite that runs offline in CI. Also extracts invoices and receipts into structured data with per-field confidence.
-- **[nyx](https://github.com/G-Delboni/nyx)**: Windows tray app that supervises coding agents, in Tauri 2, Rust and React. Follows sessions through hooks, delegates work in steps that wait for human approval, and speaks its alerts. An MVP in development.
-- **[AITaskAssistant](https://github.com/G-Delboni/AITaskAssistant)** (Lume): productivity assistant in Java 21, Spring Boot and Spring AI with Google Gemini. The model turns natural language into a structured command; the Java code validates it, applies the business rules and owns the database.
-- **[SpringAiFinancial](https://github.com/G-Delboni/SpringAiFinancial)**: personal finance assistant with Spring AI tool calling and speech-to-text, protected by an API key and a rate limiter.
+### Íris · public soon
 
-## More
+- **Problem:** a personal assistant is only useful if it knows your routine and can act in your apps, and only safe if it never acts on its own.
+- **System:** an assistant built on Claude that manages tasks, routines and coding projects. Every action that creates, changes or deletes something waits for a click.
+- **Status:** the text-based core is in review. Voice comes next. The repository opens when that phase closes.
 
-- **[yoru](https://github.com/G-Delboni/yoru)**: personal organizer that runs on your own computer. FastAPI and SQLite server, with an Android app in Kotlin that syncs offline-first.
-- **[SpringOrderProject](https://github.com/G-Delboni/SpringOrderProject)**: study project for a layered orders API with Spring Data JPA. Work in progress: only the client entity exists so far.
-- **[Portfolio](https://github.com/G-Delboni/Portfolio)**: my personal site, in Vue 3 and Vite.
+### [Nyx](https://github.com/G-Delboni/nyx)
 
-## What I work with
+- **Problem:** coding agents finish or get stuck while you look elsewhere, and delegating to them without review is a risk.
+- **System:** a Windows tray app in Tauri 2, Rust and React. It follows Claude Code sessions through hooks, shows the week's usage, speaks its alerts, and delegates work in steps.
+- **Result:** human approval by construction. The model only proposes actions, and the core only acts after a click.
+
+## How I work
+
+**Customer problem → System → Production**
+
+1. **Customer problem.** I start with the people who have the problem and write down what "working" means for them.
+2. **System.** I build the smallest agent that solves it, with strict tools, cost and personal-data guards, and evals that run offline in CI.
+3. **Production.** I ship it, watch the real conversations, and turn each failure into a new eval case.
+
+## More code
+
+- **[agente-whatsapp-ia](https://github.com/G-Delboni/agente-whatsapp-ia)**: WhatsApp assistant on the Anthropic API, in Python and FastAPI. Hand-written agent loop, prompt caching, guards and an offline eval suite. Also extracts invoices and receipts into structured data with per-field confidence.
+- **[AITaskAssistant](https://github.com/G-Delboni/AITaskAssistant)** (Lume): Java 21 and Spring AI with Gemini. The model turns natural language into a structured command, and the Java code owns the business rules.
+- **[SpringAiFinancial](https://github.com/G-Delboni/SpringAiFinancial)**: personal finance assistant with Spring AI tool calling and speech-to-text.
+- **[yoru](https://github.com/G-Delboni/yoru)**: local personal organizer. FastAPI and SQLite server, with an offline-first Android app in Kotlin.
+
+## Stack
 
 - **AI:** Anthropic API (Claude), Google Gemini, Spring AI, tool calling, structured output, prompt caching, evals, guardrails
 - **Backend:** Java, Spring Boot, TypeScript, Node.js, Python, FastAPI, PostgreSQL
-- **Testing and tooling:** JUnit, MockMvc, Vitest, pytest, Playwright, Docker, GitHub Actions
-- **Security:** Linux, networking, fundamentals of pentesting and vulnerability analysis
-
-## Now
-
-Studying machine learning fundamentals and model evaluation, and publishing what I build along the way.
+- **Testing and tooling:** JUnit, Vitest, pytest, Playwright, Docker, GitHub Actions
 
 ## Contact
 
